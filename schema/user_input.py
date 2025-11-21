@@ -24,12 +24,12 @@ class UserInput(BaseModel):
     @computed_field
     @property
     def lifestyle_risk(self) -> str:
-        if self.smoker and self.bmi> 30:
+        # The model was trained on two lifestyle categories: 'low' and 'high'.
+        # Map the previously returned 'medium' bucket into 'high' to avoid
+        # unseen-category errors inside the OneHotEncoder at prediction time.
+        if self.smoker and self.bmi > 27:
             return 'high'
-        elif self.smoker and self.bmi > 27:
-            return 'medium'
-        else:
-            return 'low'
+        return 'low'
 
     @field_validator('city')
     @classmethod
