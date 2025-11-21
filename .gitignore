@@ -1,0 +1,38 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+env/
+.env/
+.venv/
+venv/
+myenv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS metadata
+Thumbs.db
+.DS_Store
+
+# Test & coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# Logs
+*.log
+
+# Model artifacts / large binaries
+*.pkl
+*.joblib
+
+# Build outputs
+dist/
+build/
+
+
